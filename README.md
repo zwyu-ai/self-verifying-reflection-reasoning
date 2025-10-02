@@ -1,12 +1,14 @@
-# Tiny Reflective Reasoner
+# Self-Verifying Reflection Helps Transformers with CoT Reasoning
 
-<center>
-Anonymous Creators
-</center>
+This is the source code for our paper accepted by NeurIPS 2025: **Self-Verifying Reflection Helps Transformers with CoT Reasoning**.
 
-This is the source code for our paper under review. Do not distribute.
+- **Main Contributor:** Zhongwei Yu (zyu950@connect.hkust-gz.edu.cn).
+- **Other Contributors:** Wannian Xia (xiawannian2020@ia.ac.cn), Xue Yan (yanxue2021@ia.ac.cn).
 
-We will open-source our code once our paper is formally accepted.
+Paper Links:
+- [OpenReview](https://openreview.net/forum?id=4MvqmXnCEr) (not camera-ready)
+- ArXiv (Comming Soon)
+- NeurIPS 2025 Proceedings (Comming Soon)
 
 ## Requirements
 
@@ -137,3 +139,4 @@ python fig.py table mult
 
 This searches for all evaluation results (files with the suffix `.eval.json`).
 You can use `--include` and `--exclude` to filter files by checking whether their paths include or exclude certain keywords. Multiple keywords are separated by commas. For example, `--include sft,self-reflect --exclude traceback` presents all results tested in RMTP execution after reflective SFT.
+
